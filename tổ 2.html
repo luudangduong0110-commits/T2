@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web tuyển dụng Tổ 2</title>
+
+    <style>
+    	body {
+    margin: 0;                 /* bỏ viền trắng mặc định */
+    background-color: #76eec6; /* đổi màu nền */
+}
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header */
+        header {
+            background: #111;
+            color: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #f39c12;
+        }
+
+        /* Banner */
+        .banner {
+            background: url('https://via.placeholder.com/1600x600') no-repeat center center/cover;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .banner h2 {
+            font-size: 50px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #f39c12;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background: #d35400;
+        }
+
+        /* Section */
+        section {
+            padding: 60px 50px;
+            text-align: center;
+        }
+
+        .features {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+        }
+
+        .feature-box {
+            width: 30%;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 768px){
+            .features{
+                flex-direction: column;
+                align-items: center;
+            }
+            .feature-box{
+                width: 80%;
+                margin-bottom: 20px;
+            }
+        }
+        .box {
+    display: flex;          /* cho nằm ngang */
+    align-items: center;    /* căn giữa theo chiều dọc */
+    justify-content: center;
+    gap: 40px;              /* khoảng cách giữa ảnh và chữ */
+    margin: 40px;
+}
+
+.image img {
+    width: 400px;
+    border-radius: 10px;
+}
+
+.text {
+    max-width: 1000px;
+}
+    </style>
+</head>
+<body>
+<header>
+	<nav>
+    <a href="file:///C:/New%20folder/%E1%BA%A3nh.html"><h1>Tổ 2</h1></a>
+    </nav>
+    <nav>
+    	<a href="#"><h1>Thông tin hướng nghiệp ngành lập trình viên<h1></a>
+    </nav>
+    <nav>
+        <a href="https://www.facebook.com/share/1CRqhQRHYU/"><h2>Xẹp</h2></a>
+    </nav>
+</header>
+<body>
+	        <li><h2><b>Ngành lập trình viên</b></h2></li>
+    <h2>Nội dung báo cáo hướng nghiệp</h2>
+    <div>
+    	  <div class="box">
+    <div class="image">
+        <img src="1.jpg" alt="Hình minh họa" width="500" height="300">
+    </div>
+    <div class="text">
+    <h2><b>Những nét sơ lược về công việc chính
+mà người làm nghề phải thực hiện.</b></h2>
+<p style="font-size: 25px;">
+-Sửa lỗi chương trình<br>
+-Nâng cấp và bảo trì hệ thống<br>
+-Làm việc nhóm với designer, tester</p>
+    </div>
+    </div>
+    <div class="box">
+    <div class="text">
+        <h2><strong>Yêu cầu thiết yếu về kiến thức và kĩ năng cần có để làm nghề.</strong> </h2>
+       
+<h3>📚1. Kiến thức cần có</h3>
+<p style="font-size: 20px;">
+-Kiến thức về ngôn ngữ lập trình như: C++, Java, Python, JavaScript…<br>
+-Hiểu về cấu trúc dữ liệu và giải thuật.<br>
+-Kiến thức về cơ sở dữ liệu (MySQL, SQL Server…).<br>
+-Hiểu cách xây dựng website hoặc phần mềm.<br>
+-Biết sử dụng các công cụ hỗ trợ như VS Code, Git,...<br></p>
+<h3>💡2. Kĩ năng cần có</h3>
+<p style="font-size: 20px;">
+-Tư duy logic tốt để giải quyết vấn đề.<br>
+-Kĩ năng phân tích và xử lý lỗi.<br>
+-Kĩ năng làm việc nhóm.<br>
+-Khả năng tự học và cập nhật công nghệ mới.<br>
+-Kiên nhẫn, cẩn thận khi viết code.<br></p>
+</div>
+        <img src="2.jpg" alt="Hình minh họa">
+</div>
+<div class="box">
+    <div class="text">
+        <h2><strong>Ngành học có liên quan ở các bậc học tiếp theo.</strong></h2>
+<h3>🎓 1. Ở bậc cao đẳng / Đại học</h3>
+<p style="font-size: 20px;">
+-Có thể theo học các ngành như:<br>
+-Công nghệ thông tin<br>
+-Khoa học máy tính<br>
+-Kỹ thuật phần mềm<br>
+-Hệ thống thông tin<br>
+-An toàn thông tin<br>
+-Trí tuệ nhân tạo<br>
+</p>
+<h3>🎓 2. Sau Đại Học (nếu học tiếp)</h3>
+<p style="font-size: 20px;">
+-Thạc sĩ Công nghệ thông tin<br>
+-Thạc sĩ Khoa học máy tính<br>
+-Nghiên cứu chuyên sâu về Trí tuệ nhân tạo, Dữ liệu lớn, An ninh mạng…<br>
+        </p>
+    </div>
+    <div class="image">
+        <img src="3.jpg" alt="Hình minh họa" width="600" height="400">
+    </div>
+</div>
+<h2 style="text-align: center;"><strong>Nhu cầu nhân lực của xã hội trong hiện tại và tương lai gần về nghề lập trình viên</strong></h2>
+<p style="text-align: center;">
+   <p style="font-size: 20px;">
+   	-Hiện nay, nghề lập trình viên có nhu cầu nhân lực rất cao do sự phát triển mạnh của công nghệ và chuyển đổi số. Nhiều doanh nghiệp cần lập trình viên để xây dựng và quản lý phần mềm, website và ứng dụng. Trong tương lai gần, nhu cầu này sẽ tiếp tục tăng, tạo ra nhiều cơ hội việc làm và thu nhập ổn định cho người theo nghề.<br><br>-Nếu số lượng người học ngành lập trình tăng cao, mức độ cạnh tranh sẽ lớn hơn. Tuy nhiên, những người có năng lực tốt, kỹ năng vững và luôn cập nhật công nghệ vẫn có nhiều cơ hội việc làm và phát triển trong nghề.
+</p>
+<img src="4.png" alt="Hình minh họa"
+     style="display: block; margin: 20px auto; width: 600px; height: 400px;">
+</body>
+<div class="banner">
+<a href="#" class="btn">Cảm Ơn Đã Đọc</a>
+    </div>
+<section>
+    <div class="features">
+        <div class="feature-box">
+            <a href="#"><h3>Thông tin về các nhóm ngành khác</h3></a>
+            <p></p>
+        </div>
+        <div class="feature-box">
+            <a href="file:///C:/New%20folder/%E1%BA%A3nh.html"><h3>Tổ 2</h3></a>
+            <p>thực hiện</p>
+        </div>
+        <div class="feature-box">
+            <a href="https://www.facebook.com/share/16PmA1xJvD/"><h3>Hỗ trợ 24/7</h3></a>
+            <p>Kha luôn sẵn sàng chăm sóc khách hàng.</p>
+        </div>
+    </div>
+</section>
+<footer>
+    <p>© 2026 Công ty của Tổ 2 | Hotline: 09999999</p>
+</footer>
+</body>
+</html>
